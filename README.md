@@ -1,6 +1,13 @@
 # Hi there 👋🏽
 <p>I was born to Cuban parents in sunny south Florida in the early ’80s — a first-generation American, figuring it out as I went.</p><p>A neighbor showed me Doom on a new PC when I was a kid, and that was it: I got hooked on computers. At 17 I joined the Navy and spent most of those years stationed in Italy.</p><p>Afterward I took a break in the Florida Keys, close to my parents, got bored, and drifted back to tinkering with computers — kicking the tires and lighting the fires, same as always.</p><br>  
 
+### Home Lab
+These days that tinkering looks like running my own private home lab and infrastructure from the ground up — mostly because I like building things the right way even when nobody's asking.
+
+- **Virtualization & Core Infrastructure:** Dual virtualization hosts with live migration, bidirectional replication, centralized directory and identity services, internal DNS, a private certificate authority, and reverse proxying.
+- **Network & Security:** Multi-VLAN network segmentation with zone-based firewalling, intrusion detection and prevention, encrypted VPN routing, hardened hosts with key-only access and least-privilege permissions, and automated log and vulnerability monitoring.
+- **Self-Hosted Operations:** Local network storage, home automation, local camera recording and low-latency streaming, and a dedicated wall-display operations dashboard.
+
 <!--
 Really interesting. Here is 2 different re-writes that AI came up with from my last paragraph.
 
